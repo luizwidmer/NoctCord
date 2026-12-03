@@ -13,8 +13,8 @@ import tempfile
 import urllib.request
 import zipfile
 
-URL = "https://github.com/stasel/WebRTC/releases/download/156.0.0/WebRTC-M156-dSYM.zip"
-SHA256 = "0d01da89de4740750b74503e2cc384af7ed37dd816151a250d7cf6996ea158ee"
+URL = "https://github.com/stasel/WebRTC/releases/download/158.0.0/WebRTC-M158-dSYM.zip"
+SHA256 = "ffc0c27ad6362a12583e54c572084d12dfe960614dd545cc82f4d6ae9eb5276b"
 BUNDLE = "WebRTC-macos-x86_64_arm64.dSYM"
 
 def digest(path):
@@ -48,7 +48,7 @@ def main():
     expected = uuids(framework / executable)
     cache = Path(__file__).resolve().parents[1] / ".build/app-store-symbols"
     cache.mkdir(parents=True, exist_ok=True)
-    source = args.symbols_zip or cache / "WebRTC-M156-dSYM.zip"
+    source = args.symbols_zip or cache / PurePosixPath(URL).name
     if not source.exists():
         partial = source.with_suffix(".download")
         try:

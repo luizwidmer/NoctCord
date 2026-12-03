@@ -45,11 +45,11 @@ and a `NoctCordRealtimeRouteV1` containing route, append, and read capabilities
 plus an expiry. Members join by publishing a group-scoped join event and then
 opening a `NoctCordMediaRoom`.
 
-The current native driver uses `stasel/WebRTC` M156 and a peer mesh capped
-by the client at eight participants. Each
-peer exchanges microphone, offer, answer, ICE, join/leave, mute/deafen, and
-screen-share control messages through the custom signaling sink. Media samples
-are never placed in a signaling envelope.
+The current native driver uses `stasel/WebRTC` M158 and a peer mesh capped
+by the client at eight participants. Each peer exchanges microphone, offer,
+answer, ICE, join/leave, mute/deafen, and screen-share control messages
+through the custom signaling sink. Media samples are never placed in a
+signaling envelope.
 
 ## Signaling protection
 
@@ -144,11 +144,10 @@ share requests screen-capture access through ScreenCaptureKit or ReplayKit.
 The application bundle, not this Swift package, is responsible for usage
 description strings, entitlements, signing, and platform permission review.
 
-The pinned M156 WebRTC binary predates a public October 27, 2026 WebRTC
-input-validation advisory. The advisory does not establish whether this Apple
-binary is affected or fixed. Calling remains enabled while that mapping is
-unresolved; maintainers must carry the risk in release notes and follow the
-binary-mapping and archive checks in `APP_STORE_RELEASE.md`.
+The applicability of the October 2026 Chrome WebRTC advisories to the
+pinned M158 iOS and macOS binaries remains open. Calling remains enabled.
+Maintainers must carry the unresolved risk in release notes and follow the
+binary-mapping and archive checks. [App Store release checks](../APP_STORE_RELEASE.md)
 
 ## Explicit non-goals
 

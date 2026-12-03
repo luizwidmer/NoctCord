@@ -14,8 +14,6 @@ final class NoctCordAppDelegate: NSObject, NSApplicationDelegate {
 
 @main
 struct NoctCordApplication: App {
-    @StateObject private var support = AppSupportStore.shared
-
     #if os(macOS)
     @NSApplicationDelegateAdaptor(NoctCordAppDelegate.self) private var appDelegate
     #endif

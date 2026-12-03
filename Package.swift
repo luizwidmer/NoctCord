@@ -15,7 +15,7 @@ if let localPath = ProcessInfo.processInfo.environment["NOCTWEAVE_PACKAGE_PATH"]
 } else {
     noctweaveDependency = .package(
         url: "https://github.com/luizwidmer/Noctweave.git",
-        revision: "7f873747447ba7c7b11d57cb9ccde63e47f20fa9"
+        revision: "29a2164d2380e8ed4cc54d50009470f364b966f4"
     )
     noctweavePackageIdentity = "Noctweave"
 }
@@ -37,8 +37,8 @@ let package = Package(
         noctweaveDependency,
         .package(
             url: "https://github.com/stasel/WebRTC.git",
-            // M156 includes matching distribution symbols. Pin the source and binary checksum.
-            revision: "3cc466ea040e5dcd1344697bf211dc4c079d1a0c"
+            // M158 pins the upstream manifest that verifies the XCFramework checksum.
+            revision: "3b7fca3bf68209386d7c9818235bd178281f90af"
         ),
     ],
     targets: [

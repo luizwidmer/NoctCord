@@ -34,12 +34,6 @@
 	<string>Noct Cord captures a selected display only while you explicitly share it with an encrypted voice room.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
-	<key>AppSupportTipProductIDs</key>
-	<array>
-		<string>org.noctweave.noctcord.tip.small</string>
-		<string>org.noctweave.noctcord.tip.medium</string>
-		<string>org.noctweave.noctcord.tip.large</string>
-	</array>
 	<key>LSApplicationCategoryType</key>
 	<string>public.app-category.social-networking</string>
 	<key>AppSupportURL</key>

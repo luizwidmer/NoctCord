@@ -1,12 +1,12 @@
 {
-  "originHash" : "e77f8b588b80b830fcf1a413a2f9e9e7f94867ede4cde054ea0ce8f84b726f25",
+  "originHash" : "0d1428d9ef145be262cdf05afdca408acf34e674f2211329b96101dcddff2a53",
   "pins" : [
     {
       "identity" : "noctweave",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/luizwidmer/Noctweave.git",
       "state" : {
-        "revision" : "7f873747447ba7c7b11d57cb9ccde63e47f20fa9"
+        "revision" : "29a2164d2380e8ed4cc54d50009470f364b966f4"
       }
     },
     {
@@ -14,7 +14,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/stasel/WebRTC.git",
       "state" : {
-        "revision" : "3cc466ea040e5dcd1344697bf211dc4c079d1a0c"
+        "revision" : "3b7fca3bf68209386d7c9818235bd178281f90af"
       }
     }
   ],
